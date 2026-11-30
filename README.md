@@ -1,6 +1,6 @@
 # Siteweb
 
-Site estático gerado com **Hugo**, publicado em [https://marcospredebon.github.io/Siteweb/](https://marcospredebon.github.io/Siteweb/).
+Site estático gerado com **Hugo**, publicado em [https://www.predebon.com.br/](https://www.predebon.com.br/).
 
 Não é um projeto Node/React/Vite/Next.js. Não existe `package.json`. A única dependência de runtime é o **Hugo Extended**.
 
@@ -17,7 +17,7 @@ Não é um projeto Node/React/Vite/Next.js. Não existe `package.json`. A única
 
 - Git
 - Hugo Extended **0.151.2** ou compatível (o CI usa exatamente essa versão)
-- Navegador para validar `http://localhost:1313/Siteweb/`
+- Navegador para validar `http://localhost:1313/`
 
 ## Instalação do Hugo (Windows)
 
@@ -50,15 +50,15 @@ Na raiz do repositório (onde está o `hugo.toml`):
 ```powershell
 git clone https://github.com/marcospredebon/Siteweb.git
 cd Siteweb
-hugo server --baseURL http://localhost:1313/Siteweb/ --appendPort=false
+hugo server --baseURL http://localhost:1313/ --appendPort=false
 ```
 
-Abra [http://localhost:1313/Siteweb/](http://localhost:1313/Siteweb/).
+Abra [http://localhost:1313/](http://localhost:1313/).
 
 Build de produção (saída em `public/`, pasta ignorada pelo Git):
 
 ```powershell
-hugo --minify --baseURL "https://marcospredebon.github.io/Siteweb/"
+hugo --minify --baseURL "https://www.predebon.com.br/"
 ```
 
 Não é necessário `npm install` nem qualquer outra instalação de pacotes JS.
@@ -82,7 +82,7 @@ git push origin main
 
 3. O workflow **Build and deploy Hugo site to GitHub Pages** gera `public/` e atualiza `gh-pages`.
 4. Aguarde o workflow `pages-build-deployment` da branch **`gh-pages`** (não o da `main`).
-5. Abra [https://marcospredebon.github.io/Siteweb/](https://marcospredebon.github.io/Siteweb/).
+5. Abra [https://www.predebon.com.br/](https://www.predebon.com.br/).
 
 Se o Pages estiver apontado para `main`, o GitHub publica o código-fonte em vez do HTML gerado. A home vira o `index.xml` residual ou um 404, e rotas como `/criatividade/` não existem.
 

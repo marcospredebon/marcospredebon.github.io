@@ -34,7 +34,7 @@ jobs:
           extended: true
 
       - name: Build site
-        run: hugo --minify --destination public --baseURL "https://marcospredebon.github.io/Siteweb/"
+        run: hugo --minify --destination public --baseURL "https://www.predebon.com.br/"
 
       - name: Verify built homepage is Hugo HTML
         run: |
